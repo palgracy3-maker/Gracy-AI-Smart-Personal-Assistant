@@ -216,6 +216,9 @@ tempCodeRunnerFile.py
 
 # Marimo
 marimo/_static/
+*.pdf
+*.ipynb
+secrets.toml
 marimo/_lsp/
 __marimo__/
 
